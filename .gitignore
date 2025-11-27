@@ -1,0 +1,40 @@
+# Xcode
+.DS_Store
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad
+*.xccheckout
+*.xcscmblueprint
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/
+
+# Swift Package Manager
+/.build/
+.swiftpm/
+Package.resolved
+
+# Xcode project files that shouldn't be committed
+*.xcworkspace
+project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+xcuserdata/
+
+# Swift
+*.xcodeproj/project.pbxproj.workingcopy
+
+# macOS
+*.swp
+
+# Firebase config (sensible) - evita subir GoogleService-Info.plist
+# Si necesitas subirlo por algún motivo, ignóralo bajo tu responsabilidad.
+GoogleService-Info.plist
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+
